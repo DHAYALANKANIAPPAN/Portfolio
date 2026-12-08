@@ -450,6 +450,8 @@ function initCertWeightageFilter() {
         card.style.display = "flex";
       } else if (filterVal === "credly") {
         card.style.display = isCredly ? "flex" : "none";
+      } else if (filterVal === "claude") {
+        card.style.display = category.includes("claude") ? "flex" : "none";
       } else if (filterVal === "high") {
         card.style.display = weight === "high" ? "flex" : "none";
       } else if (filterVal === "aws") {

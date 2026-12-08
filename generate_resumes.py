@@ -259,9 +259,17 @@ def generate_html(data):
 
 <div class="section">
   <div class="section-title">EDUCATION</div>
-  <div class="edu-row">
+  <div class="edu-row" style="margin-bottom: 4px;">
     <div class="edu-degree">Bachelor of Engineering (B.E.) – Computer Science and Engineering (Cyber Security)</div>
-    <div class="edu-inst">Sri Shakthi Institute of Engineering and Technology, Coimbatore (2024 – 2028) | CGPA: 8.21</div>
+    <div class="edu-inst">Sri Shakthi Institute of Engineering and Technology, Coimbatore (Sep. 2024 – May 2028) | CGPA: 8.21 *</div>
+  </div>
+  <div class="edu-row" style="margin-bottom: 4px;">
+    <div class="edu-degree">Higher Secondary Certificate (HSE) — Grade: 82%</div>
+    <div class="edu-inst">Bharathi Matric Higher Secondary School, Tiruppur, TN (Jun. 2022 – Mar. 2024)</div>
+  </div>
+  <div class="edu-row">
+    <div class="edu-degree">Secondary School Leaving Certificate (SSLC) — Grade: 81%</div>
+    <div class="edu-inst">RGM Matric Higher Secondary School, Tiruppur, TN (Jun. 2018 – Apr. 2022)</div>
   </div>
 </div>
 
