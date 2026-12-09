@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anthropic Claude Academy Badges — Dhayalan Kaniappan</title>
+  <meta name="description" content="All 17 verified Anthropic Claude Academy completion badges earned by Dhayalan Kaniappan with official PDF certificates and public verification links." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="nav-logo" aria-label="Portfolio Home">
+        <span class="logo-badge">DK</span>
+        <span>Dhayalan</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-link">← Full Portfolio</a></li>
+        <li><a href="../index.html#credly-badges" class="nav-link">AWS Credly Badges</a></li>
+        <li><a href="#verified-badges" class="nav-link">Claude Badges (17)</a></li>
+        <li><a href="#additional-courses" class="nav-link">Additional Courses</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Light and Dark Mode" title="Toggle Theme">
+          <span id="theme-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </span>
+        </button>
+
+        <a href="../index.html#resume" class="btn btn-secondary" style="padding: 0.5rem 1.1rem; font-size: 0.8rem;">
+          Back to Portfolio
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 6rem; padding-bottom: 5rem;">
+    <section class="section" id="verified-badges">
+      <div class="container">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem;">
+          <div>
+            <span class="eyebrow">Anthropic · Claude Academy · Verified Archive</span>
+            <h1 style="font-size: clamp(2rem, 4vw, 3.1rem); margin-top: 0.25rem;">
+              Claude Academy Completion Badges
+            </h1>
+            <p style="margin-top: 0.65rem; max-width: 700px; line-height: 1.6;">
+              Official badge showcase for <strong>Dhayalan Kaniappan</strong> across <strong>17 verified credentials</strong> in Model Context Protocol (MCP), Messages API Tool Use, LLM Evals, Claude Code, Human-Agent Teams, Enterprise Rollout, and AI Fluency. Click any badge to inspect it or open Anthropic&apos;s public verification portal directly.
+            </p>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+            <button type="button" id="copy-badges-url-btn" class="btn btn-secondary" style="font-size: 0.8rem;">
+              🔗 Copy Badges Link
+            </button>
+            <a href="../index.html#credly-badges" class="btn btn-secondary" style="font-size: 0.8rem;">
+              AWS Credly Badges →
+            </a>
+            <a href="../public/resume.pdf" download="Dhayalan_K_Resume_DevOps_Engineer.pdf" class="btn btn-primary" style="font-size: 0.8rem;">
+              📥 Download ATS Resume
+            </a>
+          </div>
+        </div>
+
+        <!-- Track Filter Bar -->
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border-main);" id="claude-track-filters">
+          <button type="button" class="btn btn-primary claude-filter-btn" data-track="all" style="font-size: 0.78rem; padding: 0.42rem 0.95rem;">All Badges (17)</button>
+          <button type="button" class="btn btn-secondary claude-filter-btn" data-track="mcp" style="font-size: 0.78rem; padding: 0.42rem 0.95rem;">MCP &amp; Agent Teams (3)</button>
+          <button type="button" class="btn btn-secondary claude-filter-btn" data-track="api" style="font-size: 0.78rem; padding: 0.42rem 0.95rem;">Messages API &amp; Evals (2)</button>
+          <button type="button" class="btn btn-secondary claude-filter-btn" data-track="code" style="font-size: 0.78rem; padding: 0.42rem 0.95rem;">Claude Code &amp; Platform (6)</button>
+          <button type="button" class="btn btn-secondary claude-filter-btn" data-track="fluency" style="font-size: 0.78rem; padding: 0.42rem 0.95rem;">Enterprise &amp; AI Fluency (6)</button>
+        </div>
+
+        <!-- All 17 Official Badges Grid -->
+        <div class="cert-grid" id="badges-showcase-grid">
+
+          <!-- 1. Model Context Protocol: Advanced Topics -->
+          <div class="pro-card cert-card badge-item" data-track="mcp">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/model-context-protocol-advanced-topics.png" data-title="Model Context Protocol: Advanced Topics — Claude Academy" data-verify="https://academy.claude.com/verify/30f73da630024524c4c371a396741b24" data-pdf="../public/certificates/claude/pdfs/model-context-protocol-advanced-topics.pdf">
+                <img src="../public/certificates/claude/badges/model-context-protocol-advanced-topics.png" alt="Model Context Protocol: Advanced Topics Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · MCP</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 5, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Model Context Protocol: Advanced Topics</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 30f73da6...741b24</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/model-context-protocol-advanced-topics.png" data-title="Model Context Protocol: Advanced Topics — Claude Academy" data-verify="https://academy.claude.com/verify/30f73da630024524c4c371a396741b24" data-pdf="../public/certificates/claude/pdfs/model-context-protocol-advanced-topics.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/30f73da630024524c4c371a396741b24" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 2. Introduction to Model Context Protocol -->
+          <div class="pro-card cert-card badge-item" data-track="mcp">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-model-context-protocol.png" data-title="Introduction to Model Context Protocol — Claude Academy" data-verify="https://academy.claude.com/verify/68f0ed6d7cf6ee7ac4ae9b5632c57777" data-pdf="../public/certificates/claude/pdfs/introduction-to-model-context-protocol.pdf">
+                <img src="../public/certificates/claude/badges/introduction-to-model-context-protocol.png" alt="Introduction to Model Context Protocol Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · MCP</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 5, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Introduction to Model Context Protocol</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 68f0ed6d...c57777</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-model-context-protocol.png" data-title="Introduction to Model Context Protocol — Claude Academy" data-verify="https://academy.claude.com/verify/68f0ed6d7cf6ee7ac4ae9b5632c57777" data-pdf="../public/certificates/claude/pdfs/introduction-to-model-context-protocol.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/68f0ed6d7cf6ee7ac4ae9b5632c57777" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 3. Tool use with the Messages API -->
+          <div class="pro-card cert-card badge-item" data-track="api">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/tool-use-with-the-messages-api.png" data-title="Tool use with the Messages API — Claude Academy" data-verify="https://academy.claude.com/verify/a88deddbf55fa4774ea55cb63af1bc03" data-pdf="../public/certificates/claude/pdfs/tool-use-with-the-messages-api.pdf">
+                <img src="../public/certificates/claude/badges/tool-use-with-the-messages-api.png" alt="Tool use with the Messages API Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · API</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 7, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Tool use with the Messages API</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: a88deddb...f1bc03</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/tool-use-with-the-messages-api.png" data-title="Tool use with the Messages API — Claude Academy" data-verify="https://academy.claude.com/verify/a88deddbf55fa4774ea55cb63af1bc03" data-pdf="../public/certificates/claude/pdfs/tool-use-with-the-messages-api.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/a88deddbf55fa4774ea55cb63af1bc03" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 4. Introduction to evals -->
+          <div class="pro-card cert-card badge-item" data-track="api">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-evals.png" data-title="Introduction to evals — Claude Academy" data-verify="https://academy.claude.com/verify/de6677863db1bf37da201c375c1e648f" data-pdf="../public/certificates/claude/pdfs/introduction-to-evals.pdf">
+                <img src="../public/certificates/claude/badges/introduction-to-evals.png" alt="Introduction to evals Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Evals</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 7, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Introduction to evals</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: de667786...1e648f</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-evals.png" data-title="Introduction to evals — Claude Academy" data-verify="https://academy.claude.com/verify/de6677863db1bf37da201c375c1e648f" data-pdf="../public/certificates/claude/pdfs/introduction-to-evals.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/de6677863db1bf37da201c375c1e648f" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 5. Claude Code in action -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-code-in-action.png" data-title="Claude Code in action — Claude Academy" data-verify="https://academy.claude.com/verify/a2436c760b7283587aca8648f946d302" data-pdf="../public/certificates/claude/pdfs/claude-code-in-action.pdf">
+                <img src="../public/certificates/claude/badges/claude-code-in-action.png" alt="Claude Code in action Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Code</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 4, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Claude Code in action</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: a2436c76...46d302</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-code-in-action.png" data-title="Claude Code in action — Claude Academy" data-verify="https://academy.claude.com/verify/a2436c760b7283587aca8648f946d302" data-pdf="../public/certificates/claude/pdfs/claude-code-in-action.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/a2436c760b7283587aca8648f946d302" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 6. Claude Code 101 -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-code-101.png" data-title="Claude Code 101 — Claude Academy" data-verify="https://academy.claude.com/verify/db0d567b4f6a0abfebb0a46fc44d454b" data-pdf="../public/certificates/claude/pdfs/claude-code-101.pdf">
+                <img src="../public/certificates/claude/badges/claude-code-101.png" alt="Claude Code 101 Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Code</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 4, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Claude Code 101</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: db0d567b...4d454b</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-code-101.png" data-title="Claude Code 101 — Claude Academy" data-verify="https://academy.claude.com/verify/db0d567b4f6a0abfebb0a46fc44d454b" data-pdf="../public/certificates/claude/pdfs/claude-code-101.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/db0d567b4f6a0abfebb0a46fc44d454b" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 7. Claude Platform 101 -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-platform-101.png" data-title="Claude Platform 101 — Claude Academy" data-verify="https://academy.claude.com/verify/a839f13b3ce9721edcb7e1bcd3255f9e" data-pdf="../public/certificates/claude/pdfs/claude-platform-101.pdf">
+                <img src="../public/certificates/claude/badges/claude-platform-101.png" alt="Claude Platform 101 Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Platform</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 4, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Claude Platform 101</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: a839f13b...255f9e</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-platform-101.png" data-title="Claude Platform 101 — Claude Academy" data-verify="https://academy.claude.com/verify/a839f13b3ce9721edcb7e1bcd3255f9e" data-pdf="../public/certificates/claude/pdfs/claude-platform-101.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/a839f13b3ce9721edcb7e1bcd3255f9e" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 8. Building effective human-agent teams (beta) -->
+          <div class="pro-card cert-card badge-item" data-track="mcp">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/building-effective-human-agent-teams.png" data-title="Building effective human-agent teams (beta) — Claude Academy" data-verify="https://academy.claude.com/verify/da997f34a53d58a2f524113af7404e66" data-pdf="../public/certificates/claude/pdfs/building-effective-human-agent-teams.pdf">
+                <img src="../public/certificates/claude/badges/building-effective-human-agent-teams.png" alt="Building effective human-agent teams Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Agents</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 7, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Building effective human-agent teams (beta)</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: da997f34...404e66</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/building-effective-human-agent-teams.png" data-title="Building effective human-agent teams (beta) — Claude Academy" data-verify="https://academy.claude.com/verify/da997f34a53d58a2f524113af7404e66" data-pdf="../public/certificates/claude/pdfs/building-effective-human-agent-teams.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/da997f34a53d58a2f524113af7404e66" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 9. Deploying Claude Enterprise with confidence -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/deploying-claude-enterprise-with-confidence.png" data-title="Deploying Claude Enterprise with confidence — Claude Academy" data-verify="https://academy.claude.com/verify/46ae4db79dacffd486f090cf6975fe0b" data-pdf="../public/certificates/claude/pdfs/deploying-claude-enterprise-with-confidence.pdf">
+                <img src="../public/certificates/claude/badges/deploying-claude-enterprise-with-confidence.png" alt="Deploying Claude Enterprise with confidence Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Enterprise</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 6, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Deploying Claude Enterprise with confidence</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 46ae4db7...75fe0b</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/deploying-claude-enterprise-with-confidence.png" data-title="Deploying Claude Enterprise with confidence — Claude Academy" data-verify="https://academy.claude.com/verify/46ae4db79dacffd486f090cf6975fe0b" data-pdf="../public/certificates/claude/pdfs/deploying-claude-enterprise-with-confidence.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/46ae4db79dacffd486f090cf6975fe0b" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 10. AI Fluency for builders -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-builders.png" data-title="AI Fluency for builders — Claude Academy" data-verify="https://academy.claude.com/verify/97ab02f76c5bd3c28f976aac9f34d13a" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-builders.pdf">
+                <img src="../public/certificates/claude/badges/ai-fluency-for-builders.png" alt="AI Fluency for builders Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Fluency</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 8, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">AI Fluency for builders</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 97ab02f7...34d13a</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-builders.png" data-title="AI Fluency for builders — Claude Academy" data-verify="https://academy.claude.com/verify/97ab02f76c5bd3c28f976aac9f34d13a" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-builders.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/97ab02f76c5bd3c28f976aac9f34d13a" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 11. Claude 101 -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-101.png" data-title="Claude 101 — Claude Academy" data-verify="https://academy.claude.com/verify/f91ba541c010a110dd261af0daa01545" data-pdf="../public/certificates/claude/pdfs/claude-101.pdf">
+                <img src="../public/certificates/claude/badges/claude-101.png" alt="Claude 101 Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Core</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 4, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Claude 101</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: f91ba541...a01545</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/claude-101.png" data-title="Claude 101 — Claude Academy" data-verify="https://academy.claude.com/verify/f91ba541c010a110dd261af0daa01545" data-pdf="../public/certificates/claude/pdfs/claude-101.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/f91ba541c010a110dd261af0daa01545" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 12. Introduction to Claude Cowork -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-claude-cowork.png" data-title="Introduction to Claude Cowork — Claude Academy" data-verify="https://academy.claude.com/verify/dd39df24b6b1da265ef5cbcaab2add96" data-pdf="../public/certificates/claude/pdfs/introduction-to-claude-cowork.pdf">
+                <img src="../public/certificates/claude/badges/introduction-to-claude-cowork.png" alt="Introduction to Claude Cowork Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Cowork</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 5, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Introduction to Claude Cowork</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: dd39df24...2add96</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-claude-cowork.png" data-title="Introduction to Claude Cowork — Claude Academy" data-verify="https://academy.claude.com/verify/dd39df24b6b1da265ef5cbcaab2add96" data-pdf="../public/certificates/claude/pdfs/introduction-to-claude-cowork.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/dd39df24b6b1da265ef5cbcaab2add96" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 13. Introduction to Claude Tag -->
+          <div class="pro-card cert-card badge-item" data-track="code">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-claude-tag.png" data-title="Introduction to Claude Tag — Claude Academy" data-verify="https://academy.claude.com/verify/5c01c3b074a9b995c3cc05da5d7fe95d" data-pdf="../public/certificates/claude/pdfs/introduction-to-claude-tag.pdf">
+                <img src="../public/certificates/claude/badges/introduction-to-claude-tag.png" alt="Introduction to Claude Tag Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Tag</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 4, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">Introduction to Claude Tag</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 5c01c3b0...7fe95d</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/introduction-to-claude-tag.png" data-title="Introduction to Claude Tag — Claude Academy" data-verify="https://academy.claude.com/verify/5c01c3b074a9b995c3cc05da5d7fe95d" data-pdf="../public/certificates/claude/pdfs/introduction-to-claude-tag.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/5c01c3b074a9b995c3cc05da5d7fe95d" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 14. AI Fluency: Framework and foundations -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-framework-foundations.png" data-title="AI Fluency: Framework and foundations — Claude Academy" data-verify="https://academy.claude.com/verify/432fff4e34c1dbbdbd07cd729e9c6903" data-pdf="../public/certificates/claude/pdfs/ai-fluency-framework-foundations.pdf">
+                <img src="../public/certificates/claude/badges/ai-fluency-framework-foundations.png" alt="AI Fluency: Framework and foundations Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Fluency</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 6, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">AI Fluency: Framework and foundations</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 432fff4e...9c6903</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-framework-foundations.png" data-title="AI Fluency: Framework and foundations — Claude Academy" data-verify="https://academy.claude.com/verify/432fff4e34c1dbbdbd07cd729e9c6903" data-pdf="../public/certificates/claude/pdfs/ai-fluency-framework-foundations.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/432fff4e34c1dbbdbd07cd729e9c6903" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 15. AI capabilities and limitations -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-capabilities-and-limitations.png" data-title="AI capabilities and limitations — Claude Academy" data-verify="https://academy.claude.com/verify/8a5b121e43ba8dfb7c5049561d3e36c1" data-pdf="../public/certificates/claude/pdfs/ai-capabilities-and-limitations.pdf">
+                <img src="../public/certificates/claude/badges/ai-capabilities-and-limitations.png" alt="AI capabilities and limitations Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Fluency</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 6, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">AI capabilities and limitations</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: 8a5b121e...3e36c1</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-capabilities-and-limitations.png" data-title="AI capabilities and limitations — Claude Academy" data-verify="https://academy.claude.com/verify/8a5b121e43ba8dfb7c5049561d3e36c1" data-pdf="../public/certificates/claude/pdfs/ai-capabilities-and-limitations.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/8a5b121e43ba8dfb7c5049561d3e36c1" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 16. AI Fluency for creative work -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-creative-work.png" data-title="AI Fluency for creative work — Claude Academy" data-verify="https://academy.claude.com/verify/c09c2b2208f8c845216d88df6d541bff" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-creative-work.pdf">
+                <img src="../public/certificates/claude/badges/ai-fluency-for-creative-work.png" alt="AI Fluency for creative work Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Fluency</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 8, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">AI Fluency for creative work</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: c09c2b22...541bff</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-creative-work.png" data-title="AI Fluency for creative work — Claude Academy" data-verify="https://academy.claude.com/verify/c09c2b2208f8c845216d88df6d541bff" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-creative-work.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/c09c2b2208f8c845216d88df6d541bff" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+          <!-- 17. AI Fluency for small businesses -->
+          <div class="pro-card cert-card badge-item" data-track="fluency">
+            <div>
+              <div class="cert-badge-wrapper zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-small-businesses.png" data-title="AI Fluency for small businesses — Claude Academy" data-verify="https://academy.claude.com/verify/f119da2d6a7f1299abb7e7c3b0d51412" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-small-businesses.pdf">
+                <img src="../public/certificates/claude/badges/ai-fluency-for-small-businesses.png" alt="AI Fluency for small businesses Official Badge" loading="lazy" />
+              </div>
+              <div style="padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="weightage-pill weightage-high" style="background: rgba(16, 185, 129, 0.14); color: #10B981; border-color: rgba(16, 185, 129, 0.35);">Verified · Fluency</span>
+                  <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-subtle);">Dec 8, 2026</span>
+                </div>
+                <h3 style="font-size: 1.05rem; margin-top: 0.45rem;">AI Fluency for small businesses</h3>
+                <p style="font-size: 0.74rem; font-family: var(--font-mono); color: var(--text-subtle); margin-top: 0.35rem;">ID: f119da2d...d51412</p>
+              </div>
+            </div>
+            <div style="padding: 0 1.2rem 1.2rem; display: flex; gap: 0.45rem;">
+              <button type="button" class="btn btn-secondary zoomable-cert-trigger" data-img="../public/certificates/claude/badges/ai-fluency-for-small-businesses.png" data-title="AI Fluency for small businesses — Claude Academy" data-verify="https://academy.claude.com/verify/f119da2d6a7f1299abb7e7c3b0d51412" data-pdf="../public/certificates/claude/pdfs/ai-fluency-for-small-businesses.pdf" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">View Badge 🔍</button>
+              <a href="https://academy.claude.com/verify/f119da2d6a7f1299abb7e7c3b0d51412" target="_blank" rel="noreferrer" class="btn btn-primary" style="flex: 1; font-size: 0.75rem; padding: 0.45rem;">Verify ↗</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Additional Completed Modules (Non-Badge Courses) -->
+        <div id="additional-courses" style="border-top: 1px solid var(--border-main); padding-top: 2.5rem; margin-top: 3rem;">
+          <span class="eyebrow">Additional Specialized Curriculum</span>
+          <h2 style="font-size: 1.65rem; margin-top: 0.25rem; margin-bottom: 1.25rem;">Additional Claude Academy Agent &amp; SDLC Courses</h2>
+          <div class="foundation-grid">
+            <div class="foundation-card"><div><span class="weightage-pill weightage-deepdive">Agent Architecture</span><h4 style="margin-top:0.5rem;">Introduction to Subagents</h4><p style="font-size:0.78rem;color:var(--text-subtle);margin-top:0.25rem;">4 lessons · 45 min · Subagent orchestration &amp; delegation</p></div></div>
+            <div class="foundation-card"><div><span class="weightage-pill weightage-deepdive">Agent Workflows</span><h4 style="margin-top:0.5rem;">Introduction to Agent Skills</h4><p style="font-size:0.78rem;color:var(--text-subtle);margin-top:0.25rem;">6 lessons · 1 hr · Modular reusable agent skills</p></div></div>
+            <div class="foundation-card"><div><span class="weightage-pill weightage-deepdive">Engineering Playbook</span><h4 style="margin-top:0.5rem;">The AI-Native SDLC Playbook</h4><p style="font-size:0.78rem;color:var(--text-subtle);margin-top:0.25rem;">14 lessons · 1.5 hr · End-to-end AI engineering lifecycle</p></div></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem;">
+      <div>
+        <a href="../index.html" class="nav-logo">
+          <span class="logo-badge">DK</span>
+          <span>Dhayalan Kaniappan</span>
+        </a>
+        <p style="font-size: 0.78rem; color: var(--text-subtle); margin-top: 0.25rem;">
+          Verified Anthropic Claude Academy Badges · Separate from AWS Credly Credentials
+        </p>
+      </div>
+      <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; font-weight: 600;">
+        <a href="../index.html">Portfolio Home</a>
+        <a href="../index.html#credly-badges">AWS Credly</a>
+        <a href="https://github.com/DHAYALANKANIAPPAN" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/dhaya05/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Badge Preview & Verification Modal -->
+  <div class="modal-overlay" id="cert-zoom-modal">
+    <div class="modal-container" style="max-width: 780px; padding: 2rem; background: var(--bg-card);">
+      <button class="modal-close-btn" aria-label="Close Preview">✕</button>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1rem; padding-right: 2.5rem;">
+        <h3 id="cert-zoom-title" style="font-size: 1.1rem; color: var(--text-primary); margin-bottom: 0;">Badge Preview</h3>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <a id="cert-zoom-verify-link" href="#" target="_blank" rel="noreferrer" class="btn btn-primary" style="font-size: 0.76rem; padding: 0.4rem 0.9rem; display: none;">
+            Verify on Claude Academy ↗
+          </a>
+          <a id="cert-zoom-pdf-link" href="#" target="_blank" class="btn btn-secondary" style="font-size: 0.76rem; padding: 0.4rem 0.9rem; display: none;">
+            Download PDF 📥
+          </a>
+        </div>
+      </div>
+      <div style="position: relative; width: 100%; border-radius: var(--radius-md); overflow: hidden; background: #000;">
+        <img id="cert-zoom-img" src="" alt="Official Claude Academy Badge" style="width: 100%; max-height: 75vh; object-fit: contain;" />
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.claude-filter-btn');
+      const items = document.querySelectorAll('.badge-item');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const track = btn.getAttribute('data-track');
+          buttons.forEach(b => {
+            b.classList.remove('btn-primary');
+            b.classList.add('btn-secondary');
+          });
+          btn.classList.remove('btn-secondary');
+          btn.classList.add('btn-primary');
+          items.forEach(item => {
+            item.style.display = (track === 'all' || item.getAttribute('data-track') === track) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      const copyBtn = document.getElementById('copy-badges-url-btn');
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener('click', () => {
+          navigator.clipboard.writeText(window.location.href).then(() => {
+            const orig = copyBtn.textContent;
+            copyBtn.textContent = '✓ Copied Badges URL';
+            setTimeout(() => { copyBtn.textContent = orig; }, 2000);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

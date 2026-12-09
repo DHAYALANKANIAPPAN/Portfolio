@@ -497,6 +497,7 @@ function initModals() {
   const certImg = document.getElementById("cert-zoom-img");
   const certTitle = document.getElementById("cert-zoom-title");
   const certPdfLink = document.getElementById("cert-zoom-pdf-link");
+  const certVerifyLink = document.getElementById("cert-zoom-verify-link");
 
   document.querySelectorAll(".cert-badge-wrapper, .zoomable-cert-trigger").forEach(wrapper => {
     wrapper.addEventListener("click", () => {
@@ -504,10 +505,20 @@ function initModals() {
       const title = wrapper.getAttribute("data-title") || img?.alt || "Certificate";
       const src = wrapper.getAttribute("data-img") || img?.src || "";
       const pdf = wrapper.getAttribute("data-pdf") || "";
+      const verifyUrl = wrapper.getAttribute("data-verify") || "";
 
       if (certModal && certImg && certTitle) {
         certImg.src = src;
         certTitle.textContent = title;
+
+        if (certVerifyLink) {
+          if (verifyUrl) {
+            certVerifyLink.href = verifyUrl;
+            certVerifyLink.style.display = "inline-flex";
+          } else {
+            certVerifyLink.style.display = "none";
+          }
+        }
 
         if (certPdfLink) {
           if (pdf) {
